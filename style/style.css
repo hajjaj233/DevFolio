@@ -1,0 +1,554 @@
+
+.home-page {
+    background-image: url(../images/hero-bg.jpg);
+    background-size: cover ;
+    width: 100%;
+    height: 100vh;
+    background-position: center center;
+    background-attachment: fixed;
+    
+    z-index: 999;
+}
+.overlay{
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+.caption{
+    text-align: center;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+}
+.caption h1{
+    font-family: "Source Sans 3", serif;
+    font-size: 72px;
+    font-weight: 600;
+    color: white;
+}
+.caption span{
+    font-family: "Source Sans 3", serif;
+    font-size: 40px;
+    font-weight: 600;
+    color: white;
+}
+.caption span::after{
+    content: "|";
+}
+/* .nav-item a::before{
+    content: "";
+    position: absolute;
+    height: 3px;
+    background-color: #0078FF;
+    width: 100px;
+    bottom: 12;
+} */
+
+
+
+
+
+.my-margl{
+    margin-left: 80px;
+}
+.my-margr{
+    margin-right: 80px;
+}
+.collapse ul li a{
+    font-family: "Noto Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    margin-left: 20px;
+}
+.navbar-brand{
+    font-family: "Source Sans 3", serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: white;
+}
+.dropdown-menu li a:hover{
+    color: blue;
+}
+.card1{
+    width: 85%;
+    margin: auto;
+    height: 550px;
+    display: flex;
+    flex-direction: row;
+    background-image: #FFFFFF;
+    
+}
+
+
+.card1 .details{
+    width: 50%;
+    margin-left: 20px;
+}
+.card1 .about{
+    width: 50%;
+    margin-top: 50px;
+    margin-left: 70px;
+}
+.card1 .upper{
+    display: flex;
+    gap: 20px ;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+.card1 .upper .right{
+    order: 5;
+}
+.card1 .upper .right span{
+    font-family: "Source Sans 3", serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: rgb(30, 30, 30);
+}
+.card1 .upper .right p{
+    font-family: "Source Sans 3", serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #6A6A61;
+}
+.marg{
+    margin-top: 15px;
+}
+.skills{
+    font-family: "Source Sans 3", serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: rgb(30, 30, 30);
+
+}
+.about h3{
+    font-family: "Source Sans 3", serif;
+    font-size: 32px;
+    font-weight: 500;
+    color: rgb(30, 30, 30);
+    margin-bottom: 50px;
+}
+.about p{
+    font-family: "Source Sans 3", serif;
+    font-size: 20px;
+    font-weight: 300;
+    color: rgb(78, 78, 78);
+}
+.progress{
+    height: 10px;
+}
+.title{
+    text-align: center;
+    margin-bottom: 50px;
+}
+.title h2{
+    font-family: "Source Sans 3", serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: rgb(30, 30, 30);
+}
+.title span{
+    font-family: "Source Sans 3", serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: rgb(78, 78, 78);
+}
+
+.card{
+    width: 440px;
+    height: 370px;
+    
+}
+.card-body h5{
+    font-family: "Source Sans 3", serif;
+    font-size: 25px;
+    font-weight: 600;
+    color: rgb(30,30,30);
+}
+.card-body p{
+    font-family: "Source Sans 3", serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: rgb(78, 78, 78);
+}
+.icon{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    position: absolute;
+    top: 3%;
+    right: 40%;
+   
+}
+.card:hover .icon{
+    transition-duration: 0.6s;
+    background-color: #0078FF;
+    color: white;
+    
+}
+
+.section{
+    width: 100%;
+    height: 60vh;
+    background-image: url(../images/post-3.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+.overall{
+    width: 100%;
+    height: 60vh;
+    background-color: rgba(10, 95, 191,0.8);
+}
+.top-half{
+    top: 250%;
+}
+.tit h2{
+    font-family: "Source Sans 3", serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: rgb(30, 30, 30);
+}
+.tit p{
+    font-family: "Source Sans 3", serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: rgb(78, 78, 78);
+}
+.card-body h6{
+    font-family: "Source Sans 3", serif;
+    font-size: 19px;
+    font-weight: 500;
+    color: rgb(30, 30, 30);
+}
+.card-body p{
+    font-family: "Source Sans 3", serif;
+    font-size: 13px;
+    font-weight: 400;
+    color: rgb(78, 78, 78);
+}
+.card-body span{
+    font-family: "Source Sans 3", serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: rgb(0, 120, 255);
+}
+.my-pos{
+    right: 35;
+    bottom: 30;
+}
+.portofolio{
+    overflow: hidden;
+}
+.portofolio .card{
+    overflow: hidden;
+}
+.portofolio .card-body{
+    overflow: hidden;
+    
+}
+.portofolio .card:hover img{
+    transform:scale(1.1);
+    transition-duration: 1s;
+    
+}
+.carousel-indicators [data-bs-target]{
+    text-indent: 0;
+    height: 13px;
+    width: 13px;
+    border-radius: 50%;
+}
+#carouselExampleIndicators{
+    background-image: url(../images/overlay-bg.jpg);
+    width: 100%;
+    height: 60vh;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+.over{
+    width: 100%;
+    height: 60vh;
+    background-color: rgba(10, 95, 191,0.8);
+}
+.my-position{
+    right: 25%;
+    transform: translate(-50%,-110%);
+}
+.blog h2{
+    font-family: "Source Sans 3", serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: rgb(30, 30, 30);
+}
+.blog p{
+    font-family: "Source Sans 3", serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: rgb(78, 78, 78);
+}
+
+.travel span{
+    font-family: "Source Sans 3", serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: rgb(255, 255, 255);
+    
+}
+.card-body h3{
+    font-family: "Source Sans 3", serif;
+    font-size: 21px;
+    font-weight: 500;
+    color: rgb(0, 0, 0);
+    margin-top: 10px;
+}
+.card-text{
+    font-family: "Source Sans 3", serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: rgb(78, 78, 78);
+}
+.card-body h3:hover{
+    transition-duration: 0.7s;
+    color: blue;
+    cursor: pointer;
+}
+.last-section{
+    background-image: url(../images/overlay-bg.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 110vh;
+    
+}
+.overall2{
+    width: 100%;
+    height: 110vh;
+    background-color: rgba(10, 95, 191,0.8);
+}
+.my-btn:hover{
+    background-color: #3393FF;
+    transition-duration: 0.6s;
+    border: 3px solid #D7E7F0;
+}
+
+.my-marg{
+    margin-top: 100px;
+}
+.get-touch h2{
+    font-family: "Source Sans 3", serif;
+    font-size: 40px;
+    font-weight: 500;
+    color: rgb(30, 30, 30);
+}
+.get-touch p{
+    font-family: "Source Sans 3", serif;
+    font-size: 20px;
+    font-weight: 300;
+    color: rgb(78, 78, 78);
+}
+.form h2{
+    font-family: "Source Sans 3", serif;
+    font-size: 40px;
+    font-weight: 500;
+    color: rgb(30, 30, 30);
+}
+#footer p{
+    font-family: "Source Sans 3", serif;
+    font-size: 16px;
+    font-weight: 400;
+    
+}
+#footer span{
+    font-family: "Source Sans 3", serif;
+    font-size: 16px;
+    font-weight: 700;
+    
+}
+.info i:hover{
+    background-color: #0F80FF;
+    transition-duration: 0.7s;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+@media all and (min-width:1200) {
+    
+    .card{
+        width: 20%;
+        display: flex;
+        justify-content: center;
+    }
+}
+
+
+@media all and (min-width:992px) and (max-width:1200px) {
+    .card1 .about {
+        
+        width: 50%;
+    }
+    
+    .card1{
+        display: flex;
+        width: 100%;
+        height: 100vh;
+    }
+    .parent-top{
+        flex-direction: row;
+        justify-self:center;
+    }
+    .parent-top .card{
+        width: 30%;
+    }
+    .parent-down{
+        flex-direction: row;
+        justify-content: center;
+    }
+    .parent-down .card{
+        width: 30%;
+    }
+    .icon{
+        width: 70px;
+        height: 70px;
+        position: absolute;
+        top: 2%;
+        right: 38%; 
+    }
+    
+}
+
+
+@media all and (min-width:768px) and (max-width:992px) {
+    
+    .card1 .about {
+        
+        width: 50%;
+    }
+    
+    .card1{
+        display: flex;
+        width: 100%;
+        height: 100vh;
+    }
+    .parent-top{
+        flex-direction: row;
+        justify-self:center;
+    }
+    .parent-top .card{
+        width: 30%;
+    }
+    .parent-down{
+        flex-direction: row;
+        justify-content: center;
+    }
+    .parent-down .card{
+        width: 30%;
+    }
+    .icon{
+        width: 70px;
+        height: 70px;
+        position: absolute;
+        top: 2%;
+        right: 38%; 
+    }
+    .row{
+        display: flex;
+        justify-content: center;
+    }
+    .card-body{
+        display: flex;
+        justify-content: center;
+    }
+    
+}
+
+
+@media all and (min-width:576px) and (max-width:768px) {
+    .upper{
+        display: flex;
+        flex-wrap: wrap ;
+    }
+    .card1 .about {
+        margin: 0 0 10px 20px ;
+        width: 100%;
+    }
+    
+    .card1{
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+        height:1250px;
+    }
+    .parent-top{
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+    .parent-down{
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+    .section{
+        height: 100vh;
+    }
+    .overall{
+        width: 100%;
+        height: 100vh;
+    }
+    .statics{
+        display: flex;
+        flex-direction: column;
+        top: 0;
+        margin-top: 100px;
+    }
+    
+}
+
+
+@media all and (max-width:576px)  {
+    .upper{
+        display: flex;
+        flex-wrap: wrap ;
+    }
+    .card1 .about {
+        margin: 10px 0 10px 20px ;
+        width: 100%;
+    }
+    
+    .card1{
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+        height:1250px;
+    }
+    .parent-top{
+        flex-direction: column;
+        align-items: center;
+    }
+    .parent-down{
+        flex-direction: column;
+        align-items: center;
+    }
+    .section{
+        height: 100vh;
+    }
+    .overall{
+        width: 100%;
+        height: 100vh;
+    }
+    .statics{
+        display: flex;
+        flex-direction: column;
+        top: 0;
+        margin-top: 100px;
+    }
+    .row{
+        display: flex;
+        justify-content: center;
+    }
+   
+}
